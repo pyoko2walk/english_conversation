@@ -1,0 +1,9 @@
+cd english_conversation
+> python -m venv env
+env\scripts\activate.bat
+> pip install -r requirements.txt
+> https://github.com/
+> https://github.com/pyoko2walk/english_conversation.git
+> git clone https://github.com/pyoko2walk/english_conversation.git
+git add .
+git commit -m "first commit."
