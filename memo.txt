@@ -4,6 +4,9 @@ env\scripts\activate.bat
 > pip install -r requirements.txt
 > https://github.com/
 > https://github.com/pyoko2walk/english_conversation.git
-> git clone https://github.com/pyoko2walk/english_conversation.git
+> git init
 git add .
 git commit -m "first commit."
+> git remote add origin https://github.com/pyoko2walk/english_conversation.git
+> git branch -m master main
+git push -u origin main
