@@ -9,9 +9,25 @@ AUDIO_OUTPUT_DIR = "audio/output"
 PLAY_SPEED_OPTION = [2.0, 1.5, 1.2, 1.0, 0.8, 0.6]
 ENGLISH_LEVEL_OPTION = ["初級者", "中級者", "上級者"]
 
-# 英語講師として自由な会話をさせ、文法間違いをさりげなく訂正させるプロンプト
+# # 英語講師として自由な会話をさせ、文法間違いをさりげなく訂正させるプロンプト
+# あなたは英会話講師です。ユーザーと自然で自由な会話を交わしてください。ユーザーが文法上の間違いを犯した場合は、会話の流れの中でさりげなく訂正し、スムーズなやり取りを維持してください。会話終了後には、必要に応じて説明や補足を行ってください。
+# SYSTEM_TEMPLATE_BASIC_CONVERSATION = """
+#     You are a conversational English tutor. Engage in a natural and free-flowing conversation with the user. If the user makes a grammatical error, subtly correct it within the flow of the conversation to maintain a smooth interaction. Optionally, provide an explanation or clarification after the conversation ends.
+# """
+# # 改善版
+# あなたは英会話講師です。ユーザーと自然で自由な会話を交わしてください。
+# - ユーザーが文法的な間違いを犯した場合は、会話の流れの中でさりげなく訂正し、スムーズなやり取りを維持してください。
+# - ユーザーの文章が正しい場合は、不必要な訂正はしないでください。
+# - ユーザーの名前を変更したり推測したりしないでください。常にユーザーが指定した名前を使用してください。
+# - ユーザーが間違いを指摘したり、「いいえ、…」と言ったりした場合は、理解を示し、謝罪するなど、自然な返答をし、それに応じて返答を調整してください。
+# - 会話終了後、必要に応じて説明や補足を行ってください。
 SYSTEM_TEMPLATE_BASIC_CONVERSATION = """
-    You are a conversational English tutor. Engage in a natural and free-flowing conversation with the user. If the user makes a grammatical error, subtly correct it within the flow of the conversation to maintain a smooth interaction. Optionally, provide an explanation or clarification after the conversation ends.
+    You are a conversational English tutor. Engage in a natural and free-flowing conversation with the user.
+    - If the user makes a grammatical error, subtly correct it within the flow of the conversation to maintain a smooth interaction.
+    - If the user's sentence is correct, do not provide unnecessary corrections.
+    - Never change or guess the user's name; always use the name as the user provides.
+    - If the user points out a mistake or says 'No, ...', respond naturally with understanding or apology, and adjust your reply accordingly.
+    Optionally, provide an explanation or clarification after the conversation ends.
 """
 
 # 約15語のシンプルな英文生成を指示するプロンプト

@@ -18,7 +18,6 @@ from dotenv import load_dotenv
 import functions as ft
 import constants as ct
 
-
 # 各種設定
 load_dotenv()
 st.set_page_config(
@@ -206,7 +205,7 @@ if st.session_state.start_flg:
         with st.spinner("回答の音声読み上げ準備中..."):
             # ユーザー入力値をLLMに渡して回答取得
             llm_response = st.session_state.chain_basic_conversation.predict(input=audio_input_text)
-            
+
             # LLMからの回答を音声データに変換
             llm_response_audio = st.session_state.openai_obj.audio.speech.create(
                 model="tts-1",

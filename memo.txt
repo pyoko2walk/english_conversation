@@ -4,9 +4,17 @@ env\scripts\activate.bat
 > pip install -r requirements.txt
 > https://github.com/
 > https://github.com/pyoko2walk/english_conversation.git
+pip freeze > requirements.txt
 > git init
 git add .
 git commit -m "first commit."
 > git remote add origin https://github.com/pyoko2walk/english_conversation.git
 > git branch -m master main
 git push -u origin main
+
+** need freeze (pip add)
+
+streamlit run main.py
+停止：Ctrl + C
+
+改善：SYSTEM_TEMPLATE_BASIC_CONVERSATION の調整
